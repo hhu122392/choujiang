@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>抽奖活动</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="app" style="position: relative; overflow-x: hidden; min-height: 100vh;">
+        <!-- Header Section -->
+        <header class="header-section">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center gap-sm">
+                    <div class="organizer-avatar">
+                        <img id="organizer-avatar-img" src="" alt="Avatar">
+                    </div>
+                    <div>
+                        <div class="text-xs" style="opacity: 0.8;">主办方</div>
+                        <div class="font-bold text-sm" id="organizer-name">Loading...</div>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-subscribe" id="btn-subscribe">订阅通知</button>
+                    <button class="btn-menu" id="btn-menu">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M3 12h18M3 6h18M3 18h18" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Hero Banner (Carousel) -->
+            <section class="card banner-card">
+                <div id="banner-carousel" class="carousel-container">
+                    <!-- Slides injected by JS -->
+                </div>
+
+                <!-- Marquee Overlay -->
+                <div id="marquee-overlay" class="marquee-overlay">
+                    <!-- Content injected by JS -->
+                </div>
+
+                <div class="countdown-overlay">
+                    <span class="text-xs">距离结束:</span>
+                    <span id="countdown-timer" class="countdown-timer">Loading...</span>
+                </div>
+            </section>
+
+            <!-- Prize List -->
+            <section class="card">
+                <h3 class="font-bold text-lg mb-2">奖品列表</h3>
+                <div class="prize-list">
+                    <!-- Item 1 -->
+                    <div class="prize-item">
+                        <div class="prize-img">
+                            <img src="https://placehold.co/100x100/black/white?text=iPhone" alt="iPhone">
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center gap-xs">
+                                <span class="prize-badge">一等奖</span>
+                                <span class="text-sm font-bold">iPhone 15 Pro Max</span>
+                            </div>
+                            <div class="text-xs text-secondary mt-1">共 1 份</div>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="prize-item">
+                        <div class="prize-img">
+                            <img src="https://placehold.co/100x100/orange/white?text=Gift" alt="Gift">
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center gap-xs">
+                                <span class="prize-badge">二等奖</span>
+                                <span class="text-sm font-bold">Amazon 礼品卡 $50</span>
+                            </div>
+                            <div class="text-xs text-secondary mt-1">共 10 份</div>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="prize-item">
+                        <div class="prize-img">
+                            <img src="https://placehold.co/100x100/green/white?text=10%" alt="Coupon">
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center gap-xs">
+                                <span class="prize-badge">参与奖</span>
+                                <span class="text-sm font-bold">优惠券 10%</span>
+                            </div>
+                            <div class="text-xs text-secondary mt-1">共 500 份</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-2">
+                    <button class="text-xs text-secondary flex items-center justify-center w-full gap-xs">
+                        展开更多
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Sponsor -->
+            <section class="card">
+                <h3 class="font-bold text-lg mb-3">抽奖活动赞助商</h3>
+                <div class="flex items-center justify-between gap-md">
+                    <div class="flex items-center gap-sm flex-1">
+                        <div class="w-12 h-12 flex items-center justify-center">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Logo_NIKE.svg/120px-Logo_NIKE.svg.png"
+                                alt="Nike" style="max-height: 24px;">
+                        </div>
+                        <div class="flex-1">
+                            <div class="font-bold text-sm">耐克官方</div>
+                            <div class="text-xs text-secondary">行动起来!查看全新系列</div>
+                        </div>
+                    </div>
+                    <button class="btn-primary btn-sm" style="border-radius: 8px; padding: 6px 12px;">查看商店</button>
+                </div>
+            </section>
+
+            <!-- Description -->
+            <section class="card">
+                <h3 class="font-bold text-lg mb-4">抽奖说明</h3>
+                <div class="text-sm text-secondary space-y-2" style="line-height: 1.6;">
+                    <p><span class="font-medium text-main">抽奖规则:</span> 首页福利每日更新,进入抽奖助手小程序即可参与。</p>
+                    <img src="https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?w=800&auto=format&fit=crop"
+                        alt="Example" class="rounded-lg my-2">
+                    <p><span class="font-medium text-main">填写地址兑奖:</span> 开奖后 72 小时内,逾期视为自动放弃。</p>
+                </div>
+            </section>
+
+            <!-- Action Board -->
+            <section class="card text-center">
+                <div class="text-sm text-secondary mb-4">做任务获得更多抽奖码</div>
+                <div class="flex justify-center mb-4">
+                    <button class="btn-primary btn-cta-large">
+                        <span>参与抽奖</span>
+                        <span class="text-xs font-normal opacity-80 mt-1">获取抽奖码</span>
+                    </button>
+                </div>
+                <div class="text-xs text-secondary mb-4">
+                    已有 9052 人参与, <span class="text-primary">查看全部 ></span>
+                </div>
+            </section>
+
+            <!-- Tasks -->
+            <section class="card" style="margin-bottom: 80px;">
+                <h3 class="font-bold text-lg mb-4">任务列表</h3>
+                <div class="task-list">
+                    <!-- Task 1 -->
+                    <div class="task-item">
+                        <div class="flex items-center">
+                            <div class="task-icon">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg"
+                                    alt="YT" style="width: 24px;">
+                            </div>
+                            <div>
+                                <div class="font-bold text-base">订阅频道</div>
+                                <div class="text-xs text-primary font-medium">+3 抽奖码</div>
+                            </div>
+                        </div>
+                        <button class="btn-task">前往</button>
+                    </div>
+                    <!-- Task 2 -->
+                    <div class="task-item">
+                        <div class="flex items-center">
+                            <div class="task-icon">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA"
+                                    style="width: 24px;">
+                            </div>
+                            <div>
+                                <div class="font-bold text-base">加入群组</div>
+                                <div class="text-xs text-primary font-medium">+1 抽奖码</div>
+                            </div>
+                        </div>
+                        <button class="btn-task">前往</button>
+                    </div>
+                    <!-- Task 3 -->
+                    <div class="task-item">
+                        <div class="flex items-center">
+                            <div class="task-icon">
+                                <img src="https://cdn-icons-png.flaticon.com/512/166/166258.png" alt="Invite"
+                                    style="width: 24px;">
+                            </div>
+                            <div>
+                                <div class="font-bold text-base">邀请好友</div>
+                                <div class="text-xs text-primary font-medium">+3 抽奖码 / 人</div>
+                            </div>
+                        </div>
+                        <button class="btn-task">邀请</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Sidebar (Moved Inside #app) -->
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="user-profile">
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Guest" class="user-avatar"
+                        id="user-avatar">
+                    <div>
+                        <div class="font-bold text-sm" id="user-name">未登录用户</div>
+                        <div class="text-xs text-secondary">点击头像登录</div>
+                    </div>
+                </div>
+            </div>
+            <nav class="sidebar-menu" id="sidebar-menu">
+                <!-- Menu items injected by JS -->
+            </nav>
+        </aside>
+    </div>
+
+    <script src="debug.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
