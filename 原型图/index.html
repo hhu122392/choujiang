@@ -7,6 +7,13 @@
     <title>抽奖活动</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Description Section Styles */
+        .desc-content {
+            position: relative;
+            /* Removed collapse/expand styles */
+        }
+    </style>
 </head>
 
 <body>
@@ -130,12 +137,38 @@
             <!-- Description -->
             <section class="card">
                 <h3 class="font-bold text-lg mb-4">抽奖说明</h3>
-                <div class="text-sm text-secondary space-y-2" style="line-height: 1.6;">
-                    <p><span class="font-medium text-main">抽奖规则:</span> 首页福利每日更新,进入抽奖助手小程序即可参与。</p>
-                    <img src="https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?w=800&auto=format&fit=crop"
-                        alt="Example" class="rounded-lg my-2">
-                    <p><span class="font-medium text-main">填写地址兑奖:</span> 开奖后 72 小时内,逾期视为自动放弃。</p>
+
+                <div id="desc-content" class="desc-content">
+                    <div class="text-sm text-secondary space-y-3" style="line-height: 1.6;">
+                        <p><span class="font-medium text-main">🎉 抽奖规则:</span> 本次活动由主办方发起，旨在回馈广大粉丝的支持。所有奖品均为正品行货，请放心参与。</p>
+
+                        <!-- Video Embed Placeholder -->
+                        <div class="video-container my-3"
+                            style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px; background: #f0f0f0;">
+                            <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
+                                src="https://www.youtube.com/embed/dQw4w9WgXcQ?si=Example" 
+                                title="YouTube video player" frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                allowfullscreen></iframe>
+                        </div>
+
+                        <p><span class="font-medium text-main">📅 开奖时间:</span> 2025年12月31日 20:00 (UTC+8)</p>
+
+                        <p><span class="font-medium text-main">🎁 奖品详情:</span></p>
+                        <ul style="list-style-type: disc; padding-left: 20px;">
+                            <li>一等奖: iPhone 15 Pro Max (256GB) - 1台</li>
+                            <li>二等奖: Amazon $50 礼品卡 - 10张</li>
+                            <li>参与奖: 店铺 10% OFF 优惠券 - 500张</li>
+                        </ul>
+
+                        <p><span class="font-medium text-main">⚠️ 注意事项:</span></p>
+                        <p>1. 请确保填写的收货地址真实有效，开奖后 72 小时内未填写地址视为自动放弃。</p>
+                        <p>2. 本活动最终解释权归主办方所有。</p>
+                        <p>3. 如有疑问，请联系客服。</p>
+                    </div>
+                    <!-- Removed Gradient Overlay -->
                 </div>
+                <!-- Removed Read More Button -->
             </section>
 
             <!-- Action Board -->
