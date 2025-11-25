@@ -1,0 +1,10 @@
+﻿/* 增强卡片视觉效果的补丁 */
+.card {
+    background: #FFFFFF !important;
+    border-radius: 16px !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
+    padding: 16px !important;
+    margin-bottom: 16px !important;
+    overflow: hidden !important;
+}
